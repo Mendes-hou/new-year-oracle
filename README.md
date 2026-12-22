@@ -1,5 +1,7 @@
 # 岁签 · 2027 新年箴言抽签（GitHub Pages 版）
 
+**在线地址：<https://mendes-hou.github.io/new-year-oracle/>**
+
 一个纯静态、无需服务器的新年箴言抽签网页：填写昵称、星座、生肖，经过 4.4–7.7 秒随机时长的「深思」动画后，从 1000 句原创祝福、远景与向上生长类箴言中，抽出一张与个人信息相关的专属卡牌。
 
 ## 已包含的功能
@@ -34,7 +36,7 @@ README.md               # 本说明
 4. 打开仓库的 **Settings → Pages**。
 5. 在 **Build and deployment** 中：Source 选择 **Deploy from a branch**；Branch 选择 **main**，目录选择 **/(root)**，点击 **Save**。
 6. 等待约 1–3 分钟，刷新 Pages 页面，顶部会出现访问地址：
-   - `https://<你的GitHub用户名>.github.io/new-year-oracle/`
+   - `https://mendes-hou.github.io/new-year-oracle/`
 7. 用这个地址打开并分享即可。电脑关机后仍然可访问。
 
 ## 本地预览
